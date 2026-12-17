@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import {
   ArrowUpRight, Github, Linkedin, Mail, Menu, X, Code2, Layers3,
@@ -5,7 +6,7 @@ import {
   MapPin, Phone, Download
 } from "lucide-react";
 
-// Add GitHub project URLs and a resume PDF when you are ready to publish.
+// Add a resume PDF when you are ready to publish.
 const profile = {
   name: "Dharineesh S S",
   role: "B.Tech Information Technology Student",
@@ -33,14 +34,23 @@ const projects = [
   },
   {
     number: "02",
-    name: "FarmerDirect Market",
-    category: "Web application",
+    name: "WeatherRoute",
+    category: "Weather-aware route planning",
     description:
-      "Developed a direct farm-to-consumer agricultural marketplace that removes intermediaries and streamlines crop trading.",
+      "Developed a weather-aware route planning and risk assessment application for freight transportation, helping drivers and fleet operators compare routes using both travel efficiency and weather-related safety conditions.",
     contribution:
-      "Built a responsive frontend using HTML5, CSS3 with a glassmorphic UI, and JavaScript ES6+. Implemented offline data synchronization via Web Storage and instant localized search.",
-    stack: ["HTML5", "CSS3", "JavaScript ES6+", "Web Storage"],
-    link: "",
+      "Built a React and TypeScript frontend with a Python Django REST backend. Integrated OSRM for road routing and weather services for route checkpoint analysis. The risk assessment considers rainfall, wind, snowfall, visibility, vehicle category, and freight load weight to compare route risk and recommend a suitable option.",
+    stack: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Python",
+      "Django REST Framework",
+      "SQLite",
+      "OSRM",
+      "Weather APIs",
+    ],
+    link: "https://github.com/Dharineesh007/weather-route",
   },
 ];
 
